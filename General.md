@@ -1,3 +1,1 @@
-# **GENERAL**
-
-* [About]()
+* [About](https://github.com/GameDevTecnico/cubos/wiki/About)

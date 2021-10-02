@@ -1,5 +1,5 @@
-**GENERAL**
-* About
+[**GENERAL**](https://github.com/GameDevTecnico/cubos/wiki/General)
+* [About](https://github.com/GameDevTecnico/cubos/wiki/About)
 
 
 **GAME DEVELOPMENT**
