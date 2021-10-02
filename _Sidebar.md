@@ -8,8 +8,8 @@
 [**Engine Development**](https://github.com/GameDevTecnico/cubos/wiki/Engine-Development)
 * [Downloading the code](https://github.com/GameDevTecnico/cubos/wiki/Downloading-the-code)
 * [Compiling the code](https://github.com/GameDevTecnico/cubos/wiki/Compiling-the-code)
-   * [Visual Studio Code](https://github.com/GameDevTecnico/cubos/wiki/Compiling-with-Visual-Studio-Code)
    * [Visual Studio](https://github.com/GameDevTecnico/cubos/wiki/Compiling-with-Visual-Studio)
+   * [Visual Studio Code](https://github.com/GameDevTecnico/cubos/wiki/Compiling-with-Visual-Studio-Code)
    * [CMake](https://github.com/GameDevTecnico/cubos/wiki/Compiling-with-CMake)
 * [Contributing](https://github.com/GameDevTecnico/cubos/wiki/Contributing)
 
