@@ -12,6 +12,7 @@
    * [Visual Studio Code](https://github.com/GameDevTecnico/cubos/wiki/Compiling-with-Visual-Studio-Code)
    * [CMake](https://github.com/GameDevTecnico/cubos/wiki/Compiling-with-CMake)
 * [Contributing](https://github.com/GameDevTecnico/cubos/wiki/Contributing)
+   * [Testing](https://github.com/GameDevTecnico/cubos/wiki/Testing)
 
 
 [**Community**](https://github.com/GameDevTecnico/cubos/wiki/Community)
