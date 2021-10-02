@@ -1,11 +1,11 @@
-[**GENERAL**](https://github.com/GameDevTecnico/cubos/wiki/General)
+[**General**](https://github.com/GameDevTecnico/cubos/wiki/General)
 * [About](https://github.com/GameDevTecnico/cubos/wiki/About)
 
 
-[**GAME DEVELOPMENT**]
+[**Game Development**]()
 
 
-**ENGINE DEVELOPMENT**
+**Engine Development**
 * Downloading the code
 * Compiling the code
    * Visual Studio Code
@@ -14,9 +14,9 @@
 * Contributing
 
 
-**COMMUNITY**
+**Community**
 
 
-**CLASS REFERENCE**
+**Class References**
 * Game development API
 * Engine development API
