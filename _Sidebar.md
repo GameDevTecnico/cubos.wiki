@@ -1,22 +1,22 @@
-#GENERAL
-##About
+**GENERAL**
+* About
 
 
-#GAME DEVELOPMENT
+**GAME DEVELOPMENT**
 
 
-#ENGINE DEVELOPMENT
-##Downloading the code
-##Compiling the code
-###Visual Studio Code
-###Visual Studio
-###CMake
-##Contributing
+**ENGINE DEVELOPMENT**
+* Downloading the code
+* Compiling the code
+   * Visual Studio Code
+   * Visual Studio
+   * CMake
+* Contributing
 
 
-#COMMUNITY
+**COMMUNITY**
 
 
-#CLASS REFERENCE
-##Game development API
-##Engine development API
+**CLASS REFERENCE**
+* Game development API
+* Engine development API
