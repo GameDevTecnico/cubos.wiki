@@ -3,7 +3,7 @@
 <p align="center">
   <!-- if we ever get a site, we can put the link here-->
   <!-- <a href="https://godotengine.org"> -->
-    <img src="images/CubosLogo.png" alt="cubos. Engine logo">
+    <img src="https://github.com/GameDevTecnico/cubos/blob/main/images/CubosLogo.png" alt="cubos. Engine logo">
   <!-- </a> -->
 </p>
 
